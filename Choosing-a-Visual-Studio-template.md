@@ -1,5 +1,3 @@
-## Choosing a Visual Studio template
-
 We have several Visual Studio templates available [here](https://github.com/MSOpenTech/angle/tree/ms-master/templates/). This wiki page can help you decide which one is most suitable for your app.
 
 ### Universal 8.1 XAML App for OpenGL ES
