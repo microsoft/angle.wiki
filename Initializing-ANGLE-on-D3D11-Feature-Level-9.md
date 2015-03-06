@@ -1,5 +1,3 @@
-## Initializing ANGLE on D3D11 Feature Level 9
-
 EGL initialization on some D3D11 Feature Level 9 hardware (e.g. Windows Phones, Surface RT) requires more than a call to eglGetDisplay(). This wiki page explains how to initialize EGL on these devices.
 
 ### Short answer
