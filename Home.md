@@ -59,6 +59,7 @@ Debugging:
 
 Performance:
 * [Avoiding recompiling shaders by saving/restoring program binaries] (https://github.com/MSOpenTech/angle/wiki/Caching-compiled-program-binaries)
+* [Running your app at a lower resolution than the device] (https://github.com/MSOpenTech/angle/wiki/Reducing-Window-Size)
 * Gaining performance by using Instancing (TBC)
 
 ***
