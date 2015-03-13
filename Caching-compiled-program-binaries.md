@@ -1,5 +1,3 @@
-# Saving and loading compiled shaders to/from file
-
 ### Overview
 * Speeds up GL shader loading times.
 * Potentially allows apps to significantly reduce their startup time.
