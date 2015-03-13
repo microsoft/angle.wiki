@@ -1,4 +1,12 @@
-We have several Visual Studio templates available [here](https://github.com/MSOpenTech/angle/tree/ms-master/templates/). This wiki page can help you decide which one is most suitable for your app.
+### Overview
+
+We have several Visual Studio templates available [here](https://github.com/MSOpenTech/angle/tree/ms-master/templates/). Once you’ve installed the templates, you’ll be able to go “File -> New -> Project” in Visual Studio and easily create apps for OpenGL ES!
+
+![](https://msopentech.com/wp-content/uploads/debug-angle.png)
+
+This wiki page can help you decide which template is most suitable for your app.
+
+***
 
 ### Universal 8.1 XAML App for OpenGL ES
 
