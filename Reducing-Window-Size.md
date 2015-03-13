@@ -1,6 +1,6 @@
 ### Overview
 * Allows apps to run at a lower resolution than the device, improving their framerate
-* Apps are automatically scaled to the full window size free using the hardware scaler
+* Apps are automatically scaled to the full window size for free using the hardware scaler
 * Great for high-resolution devices with weaker GPUs
 * Only supported in Windows Store apps
 
