@@ -58,7 +58,7 @@ Debugging:
 * Using Microsoft's Graphics Diagnostics (formerly PIX) with ANGLE (TBC)
 
 Performance:
-* Avoiding recompiling shaders by saving/restoring program binaries (TBC)
+* [Avoiding recompiling shaders by saving/restoring program binaries] (https://github.com/MSOpenTech/angle/wiki/Caching-compiled-program-binaries)
 * Gaining performance by using Instancing (TBC)
 
 ***
