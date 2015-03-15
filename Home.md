@@ -66,7 +66,7 @@ Performance:
 
 ### <a name="perf"></a>Improve your ANGLE app's performance
 
-* Best practices for using ANGLE on Windows devices (TBC)
+* [Best practices for using ANGLE on Windows devices](https://github.com/MSOpenTech/angle/wiki/Getting-Good-Performance-From-ANGLE)
 
 ***
 
