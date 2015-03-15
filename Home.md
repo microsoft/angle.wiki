@@ -39,15 +39,15 @@ The Win8.0 repository contains versions of ANGLE specifically designed for the W
 
 Go and install our [Visual Studio templates!](https://github.com/MSOpenTech/angle/tree/ms-master/templates) 
 
-For help deciding which template (e.g. CoreWindow vs XAML) is most suitable for your app, visit [this wiki page](https://github.com/MSOpenTech/angle/wiki/Choosing-VS-Template).
+For help deciding which template (e.g. CoreWindow vs XAML) is most suitable for your app, visit [this wiki page](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template).
 
 ***
 
 ### <a name="samplecode"></a>Sample code and tutorials
 
 Initialization:
-* [Choosing a Visual Studio template](https://github.com/MSOpenTech/angle/wiki/Choosing-VS-Template).
-* [Initializing ANGLE on D3D11 Feature Level 9] (https://github.com/MSOpenTech/angle/wiki/Feature-Level-9)
+* [Choosing a Visual Studio template](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template).
+* [Initializing ANGLE on D3D11 Feature Level 9] (https://github.com/MSOpenTech/angle/wiki/Initializing-ANGLE-on-D3D11-Feature-Level-9)
 
 Imaging:
 * Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC) (TBC)
