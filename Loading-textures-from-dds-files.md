@@ -1,5 +1,3 @@
-## Loading textures from DDS files
-
 ### DDS files
 The DDS file format was introduced with DirectX as a way to efficiently load texture data. Though it was originally designed for DirectX, it can also be used in OpenGL.
 
