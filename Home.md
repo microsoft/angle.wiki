@@ -50,7 +50,7 @@ Initialization:
 * [Initializing ANGLE on D3D11 Feature Level 9] (https://github.com/MSOpenTech/angle/wiki/Initializing-ANGLE-on-D3D11-Feature-Level-9)
 
 Imaging:
-* Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC) (TBC)
+* [Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC)] (https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-dds-files)
 * [Loading general image files into ANGLE (for example: JPEG, PNG, BMP)] (https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-image-files)
 
 Debugging:

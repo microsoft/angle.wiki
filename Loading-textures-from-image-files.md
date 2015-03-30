@@ -1,6 +1,6 @@
 ### Compressed texture formats (e.g. ETC, ASTC, BC, DXT)
 
-Please see our wiki page about compressed textures for more info.
+Please see our [wiki page about compressed textures](https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-dds-files) for more info.
 
 ### Other texture formats (e.g. JPEG, PNG, BMP)
 
