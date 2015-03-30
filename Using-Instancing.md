@@ -43,7 +43,7 @@ If you set a divisor N (N > 0) for a certain attribute, then the data for that a
  the attribute will select the appropriate element of the attribute's buffer for the each vertex of the geometry.
 
 The OpenGL ES 3.0 methods are identical to the OpenGL ES 2.0 extension's methods, except they have the 'ANGLE'
- suffix removed.
+ suffix removed. OpenGL ES 3.0 also adds support for the built-in vertex shader variable 'gl_InstanceID'.
 
 ***
 

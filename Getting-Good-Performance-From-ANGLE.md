@@ -45,7 +45,7 @@ See [this wiki page](https://github.com/MSOpenTech/angle/wiki/Running-your-app-a
 ### - Make fewer, larger draw calls
 
 - D3D11 drivers are typically optimized to handle few draw calls, each with lots of geometry.
-- OpenGL ES drivers are typically optimized to handle lots of draw calls, each with smaller amounts of geometry.
+- Some OpenGL ES drivers are optimized to handle lots of draw calls, each with smaller amounts of geometry.
 - ANGLE uses D3D11 drivers, so apps using ANGLE should try to minimize the number of draw calls.
 - Making lots of draw calls will work; it just isn’t the most efficient way to drive D3D.
 
