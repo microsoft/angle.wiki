@@ -51,7 +51,7 @@ Initialization:
 
 Imaging:
 * Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC) (TBC)
-* Loading general image files into ANGLE (for example: JPEG, PNG, BMP) (TBC)
+* [Loading general image files into ANGLE (for example: JPEG, PNG, BMP)] (https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-image-files)
 
 Debugging:
 * Performing basic OpenGL ES graphics debugging with ANGLE (TBC)
