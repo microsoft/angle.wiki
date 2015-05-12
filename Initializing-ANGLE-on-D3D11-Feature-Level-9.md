@@ -10,7 +10,7 @@ By default, EGL APIs such as eglGetDisplay do not expose D3D11 Feature Level 9. 
 
 Here’s a snippet of code showing how to initialize an EGL display to D3D11 Feature Level 9.3:
 
-    constEGLint displayAttributes[] =
+    const EGLint displayAttributes[] =
     {
         EGL_PLATFORM_ANGLE_TYPE_ANGLE, EGL_PLATFORM_ANGLE_TYPE_D3D11_ANGLE,
         EGL_PLATFORM_ANGLE_MAX_VERSION_MAJOR_ANGLE, 9,
@@ -22,18 +22,18 @@ Here’s a snippet of code showing how to initialize an EGL display to D3D11 Fea
  
     if (!eglGetPlatformDisplayEXT)
     {
-        throwException::CreateException(E_FAIL, L"Failed to get function eglGetPlatformDisplayEXT");
+        throw Exception::CreateException(E_FAIL, L"Failed to get function eglGetPlatformDisplayEXT");
     }
  
     mEglDisplay = eglGetPlatformDisplayEXT(EGL_PLATFORM_ANGLE_ANGLE, EGL_DEFAULT_DISPLAY, displayAttributes);
     if (mEglDisplay == EGL_NO_DISPLAY)
     {
-        throwException::CreateException(E_FAIL, L"Failed to get EGL display");
+        throw Exception::CreateException(E_FAIL, L"Failed to get EGL display");
     }
  
     if (eglInitialize(mEglDisplay, NULL, NULL) == EGL_FALSE)
     {
-        throwException::CreateException(E_FAIL, L"Failed to initialize EGL");
+        throw Exception::CreateException(E_FAIL, L"Failed to initialize EGL");
     }
 
 To get Feature Level 9.3, the EGL_PLATFORM_ANGLE_MAX_VERSION_MAJOR_ANGLE attribute has been set to 9 and the EGL_PLATFORM_ANGLE_MAX_VERSION_MINOR_ANGLE attribute has been set to 3.
