@@ -39,7 +39,7 @@ Performance:
 * [Gaining performance by using Instancing](https://github.com/MSOpenTech/angle/wiki/Using-Instancing)
 
 Windows Store Application Certifcation:
-* [Supporting the Windows Store Certification D3D Device Trim requirement](https://github.com/MSOpenTech/angle/wiki/Supporting-d3d-trim-requirement)
+* [Supporting the Windows Store Certification D3D Device Trim requirement](https://github.com/MSOpenTech/angle/wiki/Supporting-D3D-Device-Trim-requirement)
 
 ***
 
