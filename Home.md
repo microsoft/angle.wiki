@@ -2,7 +2,7 @@
 
 ### Navigation
 
-1. [Where to begin with ms-master] (#beginangle)
+1. [Where to begin with ms-master](#beginangle)
 2. [Sample code and tutorials](#samplecode)
 3. [Improve your ANGLE app's performance](#perf)
 4. [Known issues and Breaking Changes](#knownissues)
@@ -23,20 +23,23 @@ For help deciding which template (e.g. CoreWindow vs XAML) is most suitable for 
 
 Initialization:
 * [Choosing a Visual Studio template](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template)
-* [Initializing ANGLE on D3D11 Feature Level 9] (https://github.com/MSOpenTech/angle/wiki/Initializing-ANGLE-on-D3D11-Feature-Level-9)
+* [Initializing ANGLE on D3D11 Feature Level 9](https://github.com/MSOpenTech/angle/wiki/Initializing-ANGLE-on-D3D11-Feature-Level-9)
 
 Imaging:
-* [Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC)] (https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-dds-files)
-* [Loading general image files into ANGLE (for example: JPEG, PNG, BMP)] (https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-image-files)
+* [Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC)](https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-dds-files)
+* [Loading general image files into ANGLE (for example: JPEG, PNG, BMP)](https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-image-files)
 
 Debugging:
 * Performing basic OpenGL ES graphics debugging with ANGLE (Coming soon!)
 * Using Microsoft's Graphics Diagnostics (formerly PIX) with ANGLE (Coming soon!)
 
 Performance:
-* [Avoiding recompiling shaders by saving/restoring program binaries] (https://github.com/MSOpenTech/angle/wiki/Caching-compiled-program-binaries)
-* [Running your app at a lower resolution than the device] (https://github.com/MSOpenTech/angle/wiki/Running-your-app-at-a-lower-resolution-than-the-device)
-* [Gaining performance by using Instancing] (https://github.com/MSOpenTech/angle/wiki/Using-Instancing)
+* [Avoiding recompiling shaders by saving/restoring program binaries](https://github.com/MSOpenTech/angle/wiki/Caching-compiled-program-binaries)
+* [Running your app at a lower resolution than the device](https://github.com/MSOpenTech/angle/wiki/Running-your-app-at-a-lower-resolution-than-the-device)
+* [Gaining performance by using Instancing](https://github.com/MSOpenTech/angle/wiki/Using-Instancing)
+
+Windows Store Application Certifcation:
+* [Supporting the Windows Store Certification D3D Device Trim requirement](https://github.com/MSOpenTech/angle/wiki/Supporting-d3d-trim-requirement)
 
 ***
 
