@@ -13,9 +13,13 @@
 
 ### <a name="beginangle"></a>Where to begin with ms-master
 
-Go and install our [Visual Studio templates!](https://github.com/MSOpenTech/angle/wiki/Installing-Templates) 
+There are two ways to get started with using ANGLE in your Visual Studio project.  
+1. Get compiled ANGLE binaries as a [NuGet package](http://github.com/MSOpenTech/angle/wiki/How-To-Use-the-ANGLE-NuGet-Package)
+2. Download and compile the ANGLE source code (see below)
 
-For help deciding which template (e.g. CoreWindow vs XAML) is most suitable for your app, visit [this wiki page](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template).
+Visual Studio project templates are only available with option 2.  
+* Learn more about installing our [Visual Studio templates](https://github.com/MSOpenTech/angle/wiki/Installing-Templates)!  
+* Visit [this wiki page](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template) for help with deciding which template (e.g. CoreWindow vs XAML) is most suitable for your app.
 
 ***
 
