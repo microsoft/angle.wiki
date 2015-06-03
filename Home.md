@@ -13,7 +13,8 @@
 
 ### <a name="beginangle"></a>Where to begin with ms-master
 
-There are two ways to get started with using ANGLE in your Visual Studio project.  
+There are two ways to get started with using ANGLE in your Visual Studio project.
+
 1. Get compiled ANGLE binaries as a [NuGet package](http://github.com/MSOpenTech/angle/wiki/How-To-Use-the-ANGLE-NuGet-Package)
 2. Download and compile the ANGLE source code (see below)
 
