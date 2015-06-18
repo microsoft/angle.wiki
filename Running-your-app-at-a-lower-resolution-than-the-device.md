@@ -8,7 +8,7 @@
 
 ### Introduction
 
-The default sizes managed by ANGLE for rendering surfaces may not be ideal for your application. Larger or smaller 
+The default resolution managed by ANGLE for rendering surfaces may not be ideal for your application. Larger or smaller 
 sizes can be specified directly during surface creation. This is done by using an IPropertySet configured with a defined 
 set of properties located in angle_windowsstore.h as the IInspectable native window type.
 
