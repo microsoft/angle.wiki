@@ -1,8 +1,10 @@
 ### Overview
 * Allows apps to run at a lower resolution than the device, improving their framerate
-* Apps are automatically scaled to the full window size for free using the hardware scaler
-* Great for high-resolution devices with weaker GPUs
+ * Apps are automatically scaled to the full window size for free using the hardware scaler
+ * Great for high-resolution devices with weaker GPUs
+* Allows apps to run at screen resolution on the device
 * Only supported in Windows Store apps
+
 
 ***
 
@@ -47,6 +49,11 @@ Example code:
         throwException::CreateException(E_FAIL, L"Failed to create EGL surface");
     }
 
+**Matching the screen resolution is achieved by calculating a scale factor using the current LogicalDpi value obtained from Windows::Graphics::DisplayInformation**
+
+    // Calculate a scale for a surface that matches the screen resolution
+    Windows::Graphics::Display::DisplayInformation^ info = Windows::Graphics::Display::DisplayInformation::GetForCurrentView();
+    float screenResolutionScale = info->LogicalDpi / 96.0f;
 
 ### Option 2 - Using a fixed resolution
 

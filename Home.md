@@ -40,7 +40,7 @@ Debugging:
 
 Performance:
 * [Avoiding recompiling shaders by saving/restoring program binaries](https://github.com/MSOpenTech/angle/wiki/Caching-compiled-program-binaries)
-* [Running your app at a lower resolution than the device](https://github.com/MSOpenTech/angle/wiki/Running-your-app-at-a-lower-resolution-than-the-device)
+* [Scaling your app to run at a different resolution on the device](https://github.com/MSOpenTech/angle/wiki/Scaling-your-app-to-run-at-different-resolution-on-the-device)
 * [Gaining performance by using Instancing](https://github.com/MSOpenTech/angle/wiki/Using-Instancing)
 
 Windows Store Application Certifcation:
