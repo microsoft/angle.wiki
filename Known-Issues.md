@@ -1,9 +1,6 @@
 ### OpenGL ES Conformance issues on D3D11 Feature Level 9_3 
 _Example D3D11 Feature Level 9_3 devices include Windows Phones_
 
-#####glDrawElements doesn't work with GL_POINTS
- - We are working on a fix for this.
-
 #####GL_MAX_VARYING_VECTORS = 7
  - For full OpenGL ES conformance, GL_MAX_VARYING_VECTORS should be >= 8.
  - We can only support 7 on D3D11 Feature Level 9_3.
