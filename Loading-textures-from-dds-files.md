@@ -22,7 +22,7 @@ OpenGL ES 2.0 provides a way to create textures from compressed data by using [g
 The [DirectX Tool Kit](https://directxtk.codeplex.com/) (DirectXTK) includes DDSTextureLoader, which is an easy-to-use helper for developers 
 wanting to load DDS files into DirectX textures. We have created a version of this helper for Windows Store apps to use with ANGLE.
 
-A sample demonstrating how to use DDSTextureLoader can be found in our [GitHub samples directory](https://github.com/MSOpenTech/angle/tree/ms-master/samples/angle/texture_loading_dds).
+A sample demonstrating how to use DDSTextureLoader can be found in our [GitHub samples directory](https://github.com/MSOpenTech/angle/tree/ms-master/samples/texture_loading_dds).
 
 To use DDSTextureLoader in your own project, copy DDSTextureLoader.h and DDSTextureLoader.cpp from the samples directory and use it like this:
 
