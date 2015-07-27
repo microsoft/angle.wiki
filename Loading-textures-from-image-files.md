@@ -22,7 +22,7 @@ wanting to load images into DirectX textures using WIC. We have created a versio
 
 ### Obtaining WICTextureLoader
 
-A sample demonstrating how to use WICTextureLoader can be found in our [GitHub samples directory](https://github.com/MSOpenTech/angle/tree/ms-master/samples/angle/texture_loading_wic). 
+A sample demonstrating how to use WICTextureLoader can be found in our [GitHub samples directory](https://github.com/MSOpenTech/angle/tree/ms-master/samples/texture_loading_wic). 
  
 To use WICTextureLoader in your own project, simply copy WICTextureLoader.h and WICTextureLoader.cpp from the samples directory and use it like this:
 
