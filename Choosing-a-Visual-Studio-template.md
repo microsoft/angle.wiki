@@ -1,6 +1,23 @@
-### Overview
+### Cross Platform Visual Studio 2015 Template
 
-We have several Visual Studio templates available [here](https://github.com/MSOpenTech/angle/tree/ms-master/templates/). Once you’ve installed the templates, you’ll be able to go “File -> New -> Project” in Visual Studio and easily create apps for OpenGL ES!
+A project template for cross-platform graphics development that uses the ANGLE.WindowsStore NuGet package is available in Visual Studio 2015.
+
+You can install the template from within Visual Studio using the online template gallery or download it from
+[here](https://visualstudiogallery.msdn.microsoft.com/61b15204-e6ae-4f9a-a59a-b3d916e1bb3f).
+
+Additional information about how to use the template can be found
+[here](http://blogs.msdn.com/b/vcblog/archive/2015/07/30/cross-platform-code-sharing-with-visual-c.aspx).
+
+![Visual Studio 2015 Template](http://blogs.msdn.com/cfs-file.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-00-65-69/4760.New_2D00_Project_2D00_Dialog_2D00_2.png)
+
+### Additional Templates
+
+Additional templates come with this repository and can be found [here](https://github.com/MSOpenTech/angle/tree/ms-master/templates/).
+Use these templates if you are compiling ANGLE yourself rather than using the ANGLE.WindowsStore NuGet package or require XAML in your application.
+**The Cross Platform Visual Studio 2015 template only supports CoreWindow**.
+
+
+Once you’ve installed the templates, you’ll be able to go "File -> New -> Project" in Visual Studio and easily create apps for OpenGL ES!
 
 ![](https://msopentech.com/wp-content/uploads/debug-angle.png)
 

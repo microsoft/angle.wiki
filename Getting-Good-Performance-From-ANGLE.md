@@ -35,7 +35,7 @@ The two flags you should enable are:
 - In OpenGL ES, the Window Surface size typically matches the screen resolution of the device.
 - Some devices have high-resolution screens but weak GPUs, which can cause performance issues.
 - The built-in hardware scaler allows your app to run at a lower resolution than the screen, and have its content scaled up to the screen’s resolution free.
-- This is configured using “IPropertySet”, which is passed to eglCreateWindowSurface.
+- This is configured using "IPropertySet", which is passed to eglCreateWindowSurface.
 - This is only supported in the Windows Store versions of ANGLE.
 
 See [this wiki page](https://github.com/MSOpenTech/angle/wiki/Running-your-app-at-a-lower-resolution-than-the-device) for more details.

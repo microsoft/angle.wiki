@@ -1,7 +1,7 @@
 Applications submitted to the Windows Store must pass the Windows App Certification Kit.  This kit launches the application and performs multiple tests to ensure that the application meets the Windows Store requirements.  
 A test category labeled Direct3D Feature Test checks if your application properly calls IDXGIDevice3::Trim when it is suspended. Starting in Windows 8.1, apps that render with Direct2D and/or Direct3D (including CoreWindow and XAML interop) must call Trim in response to the Process Lifetime Management (PLM) suspend callback.
 
-The “Direct3D Trim after Suspended” test in the “Direct3D Feature Test” category will report the following error if the Trim requirement is not met.
+The "Direct3D Trim after Suspended" test in the "Direct3D Feature Test" category will report the following error if the Trim requirement is not met.
 "One or more applications in the package did not call Trim() on their DXGI Devices while being suspended."
 
 ###What is Trim?

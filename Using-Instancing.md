@@ -19,7 +19,7 @@ With instancing, this scene can be rendered with just 4 draw calls.
 ***
 
 ### Introduction
-In graphics, “instancing” allows applications to efficiently render the same piece of geometry multiple times in a
+In graphics, "instancing" allows applications to efficiently render the same piece of geometry multiple times in a
  scene. Support for instancing is available in ANGLE (OpenGL ES 2.0) via the extension 
  [ANGLE_instanced_arrays](https://www.khronos.org/registry/gles/extensions/ANGLE/ANGLE_instanced_arrays.txt), and 
  natively in OpenGL ES 3.0+.
@@ -55,7 +55,7 @@ glDrawArrays. Our shaders use two attributes:
 	attribute vec4 aVertexPosition; // the position of each vertex in the tree
 	attribute vec2 aVertexTexCoord; // the texture coordinate of each vertex in the tree
     
-To “instance” the tree, we add a third attribute to the shaders:
+To "instance" the tree, we add a third attribute to the shaders:
 
 	attribute vec4 aInstancedTreePosition; // the position of each tree in our scene
     
