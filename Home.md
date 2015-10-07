@@ -2,25 +2,122 @@
 
 ### Navigation
 
-1. [Where to begin with ms-master](#beginangle)
-2. [Sample code and tutorials](#samplecode)
-3. [Improve your ANGLE app's performance](#perf)
-4. [Known issues and Breaking Changes](#knownissues)
-5. [Contributing to ANGLE](#contribute)
-6. [Any more questions?](#unanswered)
+1. [What is ANGLE?](#whatisangle)
+2. [Which versions of OpenGL ES are supported?](#whatversions)
+3. [Where to get ANGLE](#wheretoget)
+4. [Requirements for using ANGLE](#requirements)
+5. [Quick start from source] (#quickstartfromsource)
+6. [Sample code and tutorials](#samplecode)
+7. [Improve your ANGLE app's performance](#perf)
+8. [Known issues and Breaking Changes](#knownissues)
+9. [Contributing to ANGLE](#contribute)
+10. [Any more questions?](#unanswered)
 
 ***
 
-### <a name="beginangle"></a>Where to begin with ms-master
+### <a name="whatisangle"></a>What is ANGLE?
 
-There are two ways to get started with using ANGLE in your Visual Studio project.
+ANGLE allows Windows users to seamlessly run OpenGL ES content by efficiently translating OpenGL ES API into DirectX 11 API calls.
 
-1. Get compiled ANGLE binaries as a [NuGet package](http://github.com/MSOpenTech/angle/wiki/How-To-Use-the-ANGLE-NuGet-Package)
-2. Download and compile the ANGLE source code (see below)
+The ms-master branch in this repository is maintained by Microsoft to support the use of ANGLE by Windows Store app developers. It contains:
 
-Visual Studio project templates are only available with option 2.  
+* A copy of ANGLE that is regularly updated from the ANGLE master branch
+* Recent changes made by Microsoft that have not yet been merged back to ANGLE master (our goal is to eventually merge everything, but if you want the latest and greatest Windows Store features, you will find them here first)
+* Documentation and project templates focused on Windows Store app development
+* Sample code and utilities such as DDS and WIC texture loaders
+* This branch is the source for building the ANGLE binaries that we publish on NuGet
+
+ANGLE fully supports these C++ app types:
+
+* Universal Windows apps (Windows 10)
+* Windows 8.1 and Windows Phone 8.1 apps
+* Windows desktop applications
+
+***
+
+### <a name="whatversions"></a>What versions of OpenGL ES does ANGLE support?
+
+ANGLE supports different versions of OpenGL ES depending on the capabilities of the underlying hardware. 
+In particular, the supported version depends on which 
+[D3D Feature Levels](https://msdn.microsoft.com/en-us/library/windows/desktop/ff476876%28v=vs.85%29.aspx) 
+the hardware supports:
+
+<table>
+    <tr>
+        <th>Hardware<br>Feature Levels</th>
+        <th>Example devices</th>
+        <th>What does ANGLE support?</th>
+    </tr>
+    <tr>
+        <td>11_1<br>11_0<br>10_1<br>10_0<br></td>
+        <td>Modern Desktop PCs<br>Surface Pros</td>
+        <td>OpenGL ES 2.0<br> Parts of OpenGL ES 3.0</td>
+    </tr>
+    <tr>
+        <td>9_3</td>
+        <td>Windows Phones</td>
+        <td>OpenGL ES 2.0 (except <a href=https://github.com/MSOpenTech/angle/wiki/Known-Issues>minor corner cases</a>)</td>
+    </tr>
+    <tr>
+        <td>9_2<br>9_1</td>
+        <td>Surface RT</td>
+        <td>OpenGL ES 2.0 (via software emulation)</td>
+    </tr>
+    <tr>
+        <td>None</td>
+        <td>Raspberry Pi 2</td>
+        <td>OpenGL ES 2.0 (via software emulation)</td>
+    </tr>
+</table>
+
+***
+
+### <a name="wheretoget"></a>Getting ANGLE
+
+There are three ways to get ANGLE for Windows Store applications:
+  1. Use [Visual Studio 2015's OpenGL ES template](http://blogs.msdn.com/b/vcblog/archive/2015/07/30/cross-platform-code-sharing-with-visual-c.aspx), targeting Windows (via ANGLE), iOS and Android
+  2. Download compiled ANGLE binaries as a NuGet package. Instructions are available [here](http://github.com/MSOpenTech/angle/wiki/How-To-Use-the-ANGLE-NuGet-Package)
+  3. Download and compile the ANGLE source code from this GitHub repository
+
+Option 3 has also includes some additional Visual Studio app templates: 
 * Learn more about installing our [Visual Studio templates](https://github.com/MSOpenTech/angle/wiki/Installing-Templates)!  
 * Visit [this wiki page](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template) for help with deciding which template (e.g. CoreWindow vs XAML) is most suitable for your app.
+
+***
+
+### <a name="requirements"></a>Requirements for using ANGLE
+
+Windows 10 Development:
+* [Visual Studio 2015 Community or higher](https://www.visualstudio.com/downloads/visual-studio-2015-downloads-vs.aspx)
+* Windows 10 for local Windows development
+
+Windows 8.1 and/or Windows Phone 8.1 Development:
+* Visual Studio Community 2013 (Update 4), or higher/later.
+* Windows 8.1 for local Windows development.
+
+Clasic Windows (Desktop) Development:
+* Visual Studio 2015 Community or higher.
+
+***
+
+### <a name="quickstartfromsource"></a>Quick start from source
+
+1. Clone or download ANGLE from our GitHub repository
+2. Install our easy-to-use Visual Studio templates by running install.bat in the /templates/ directory of your copy of ANGLE, or follow [these manual steps](https://github.com/MSOpenTech/angle/wiki/Installing-Templates).
+3. Open the appropriate ANGLE Visual Studio solution for your project, and build all flavors of it
+4. In Visual Studio go "File -> New -> Project", create a new ANGLE application, and hit F5 to run it!
+
+The Windows 10 Visual Studio solution for ANGLE is located here:
+* /winrt/10/windows/src/angle.sln
+
+The Windows 8.1 Visual Studio solutions for ANGLE are located here:
+
+* /winrt/8.1/windows/src/angle.sln
+* /winrt/8.1/windowsphone/src/angle.sln
+
+The Visual Studio solution for Windows desktop applications is located here:
+
+* /src/angle.sln
 
 ***
 

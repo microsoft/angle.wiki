@@ -1,28 +1,35 @@
 Ready-to-use binaries of ANGLE are distributed via [NuGet](http://www.nuget.org). This page describes how to install the ANGLE NuGet packages into your project.
 
-The ANGLE NuGet packages work with Visual Studio 2013 Update 4 or newer, including Visual Studio 2015. These instructions assume that you are using Visual Studio 2013 Update 4 as the IDE. For using ANGLE NuGet packages with newer versions of Visual Studio, check the [NuGet documentation](http://docs.nuget.org/) for more information on using NuGet.
+The ANGLE NuGet package works with:
+* Windows 8.1 and Windows Phone 8.1 projects (Visual Studio 2013 Update 4+ or Visual Studio 2015)
+* Universal Windows Platform (Windows 10) projects (Visual Studio 2015)
 
-###Requirements:
+If you wish to use ANGLE in a classic "desktop" application then you must obtain the binaries via another method. For example, you could compile ANGLE from source.
 
-- Visual Studio 2013 Update 4 or newer
+These instructions assume that you are using Visual Studio 2013 Update 4 as the IDE, but the steps are very similar for Visual Studio 2015.
+
+###Requirements
+
+- Visual Studio 2013 Update 4 or newer, or Visual Studio 2015
 - Active internet connection
 
-###Steps to install the NuGet package in your Windows 8.1 and/or Windows Phone 8.1 project:
+###Steps to install the NuGet package
 
 1. Right click on the solution and select "Manage NuGet Packages For Solution..." from the context menu.
-2. When the "Manage NuGet Packages" dialog opens, make sure Online | nuget.org is selected as the source in the left pane.
-3. In the search box (top right of dialog), search for ANGLE.
-4. Select the "ANGLE for Windows Store" entry and click Install.
-5. In the "Select Projects" dialog, make sure all projects using ANGLE are selected and click OK.
-6. Click Close in the bottom right of the "Manage NuGet Packages" dialog.
+2. When the NuGet package management dialog opens, make sure "nuget.org" or "Online | nuget.org" is selected as the source.
+3. In the search box, search for ANGLE.
+4. Select the ANGLE.WindowsStore entry and click Install.
+5. In the project selection dialog, make sure all projects using ANGLE are selected and click Install/OK.
+6. Close the package management dialog
 
-###Steps for including ANGLE in your project code:
+Note that NuGet will automatically use the correct version of ANGLE in your project.
 
-1. In Solution Explorer, open pch.h for editing.
-2. Add the following lines to the header:  
-    `#include <EGL\egl.h>`  
-    `#include <GLES2\gl2.h>`  
-    `#include <GLES2\gl2ext.h>`  
-3. Compile your app. There should be no build errors.
+###Using ANGLE in your code
 
-From here, add your OpenGL ES code to your app. Because the header references for ANGLE are added to pch.h, you'll be able to reference ANGLE from within both projects (Windows, Windows Phone) without needing to re-include them into each individual file using GL ES calls.
+After you've installed the NuGet package, you can include the OpenGL ES headers in your source code like this:
+
+    #include <EGL\egl.h> 
+    #include <GLES2\gl2.h>
+    #include <GLES2\gl2ext.h> 
+
+NuGet will link your project against the ANGLE libraries for you.
