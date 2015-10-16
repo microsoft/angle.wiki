@@ -143,6 +143,9 @@ Performance:
 Windows Store Application Certifcation:
 * [Supporting the Windows Store Certification D3D Device Trim requirement](https://github.com/MSOpenTech/angle/wiki/Supporting-D3D-Device-Trim-requirement)
 
+Interop between OpenGL ES code and DirectX code:
+* [Using other DirectX content within ANGLE rendering, and vice-versa](https://github.com/MSOpenTech/angle/wiki/Interop-with-other-DirectX-code)
+
 ***
 
 ### <a name="perf"></a>Improve your ANGLE app's performance
