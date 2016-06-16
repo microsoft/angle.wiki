@@ -10,7 +10,7 @@ To make ANGLE call IDXGIDevice3::Trim automatically upon app suspension, you mus
 
     EGL_PLATFORM_ANGLE_ENABLE_AUTOMATIC_TRIM_ANGLE, EGL_TRUE,
 
-We have already [updated](https://github.com/MSOpenTech/angle/commit/65e8dc6f8f4d7c81a92707da941136463b70fc7e) our Visual Studio templates to include this flag.
+We have already [updated](https://github.com/Microsoft/angle/commit/65e8dc6f8f4d7c81a92707da941136463b70fc7e) our Visual Studio templates to include this flag.
 
 ### 2015-03: WARP configuration flag changed
 

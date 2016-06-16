@@ -1,4 +1,4 @@
-## Welcome to the MSOpenTech ANGLE wiki!
+## Welcome to the Microsoft ANGLE wiki!
 
 ### Navigation
 
@@ -56,7 +56,7 @@ the hardware supports:
     <tr>
         <td>9_3</td>
         <td>Windows Phones</td>
-        <td>OpenGL ES 2.0 (except <a href=https://github.com/MSOpenTech/angle/wiki/Known-Issues>minor corner cases</a>)</td>
+        <td>OpenGL ES 2.0 (except <a href=https://github.com/Microsoft/angle/wiki/Known-Issues>minor corner cases</a>)</td>
     </tr>
     <tr>
         <td>9_2<br>9_1</td>
@@ -76,12 +76,12 @@ the hardware supports:
 
 There are three ways to get ANGLE for Windows Store applications:
   1. Use [Visual Studio 2015's OpenGL ES template](http://blogs.msdn.com/b/vcblog/archive/2015/07/30/cross-platform-code-sharing-with-visual-c.aspx), targeting Windows (via ANGLE), iOS and Android
-  2. Download compiled ANGLE binaries as a NuGet package. Instructions are available [here](http://github.com/MSOpenTech/angle/wiki/How-To-Use-the-ANGLE-NuGet-Package)
+  2. Download compiled ANGLE binaries as a NuGet package. Instructions are available [here](http://github.com/Microsoft/angle/wiki/How-To-Use-the-ANGLE-NuGet-Package)
   3. Download and compile the ANGLE source code from this GitHub repository
 
 Option 3 has also includes some additional Visual Studio app templates: 
-* Learn more about installing our [Visual Studio templates](https://github.com/MSOpenTech/angle/wiki/Installing-Templates)!  
-* Visit [this wiki page](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template) for help with deciding which template (e.g. CoreWindow vs XAML) is most suitable for your app.
+* Learn more about installing our [Visual Studio templates](https://github.com/Microsoft/angle/wiki/Installing-Templates)!  
+* Visit [this wiki page](https://github.com/Microsoft/angle/wiki/Choosing-a-Visual-Studio-template) for help with deciding which template (e.g. CoreWindow vs XAML) is most suitable for your app.
 
 ***
 
@@ -103,7 +103,7 @@ Clasic Windows (Desktop) Development:
 ### <a name="quickstartfromsource"></a>Quick start from source
 
 1. Clone or download ANGLE from our GitHub repository
-2. Install our easy-to-use Visual Studio templates by running install.bat in the /templates/ directory of your copy of ANGLE, or follow [these manual steps](https://github.com/MSOpenTech/angle/wiki/Installing-Templates).
+2. Install our easy-to-use Visual Studio templates by running install.bat in the /templates/ directory of your copy of ANGLE, or follow [these manual steps](https://github.com/Microsoft/angle/wiki/Installing-Templates).
 3. Open the appropriate ANGLE Visual Studio solution for your project, and build all flavors of it
 4. In Visual Studio go "File -> New -> Project", create a new ANGLE application, and hit F5 to run it!
 
@@ -124,47 +124,47 @@ The Visual Studio solution for Windows desktop applications is located here:
 ### <a name="samplecode"></a>Sample code and tutorials
 
 Initialization:
-* [Choosing a Visual Studio template](https://github.com/MSOpenTech/angle/wiki/Choosing-a-Visual-Studio-template)
-* [Initializing ANGLE on D3D11 Feature Level 9](https://github.com/MSOpenTech/angle/wiki/Initializing-ANGLE-on-D3D11-Feature-Level-9)
+* [Choosing a Visual Studio template](https://github.com/Microsoft/angle/wiki/Choosing-a-Visual-Studio-template)
+* [Initializing ANGLE on D3D11 Feature Level 9](https://github.com/Microsoft/angle/wiki/Initializing-ANGLE-on-D3D11-Feature-Level-9)
 
 Imaging:
-* [Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC)](https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-dds-files)
-* [Loading general image files into ANGLE (for example: JPEG, PNG, BMP)](https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-image-files)
+* [Loading compressed images into ANGLE (for example: DDS, BC, DXT, ETC)](https://github.com/Microsoft/angle/wiki/Loading-textures-from-dds-files)
+* [Loading general image files into ANGLE (for example: JPEG, PNG, BMP)](https://github.com/Microsoft/angle/wiki/Loading-textures-from-image-files)
 
 Debugging:
 * Performing basic OpenGL ES graphics debugging with ANGLE (Coming soon!)
 * Using Microsoft's Graphics Diagnostics (formerly PIX) with ANGLE (Coming soon!)
 
 Performance:
-* [Avoiding recompiling shaders by saving/restoring program binaries](https://github.com/MSOpenTech/angle/wiki/Caching-compiled-program-binaries)
-* [Scaling your app to run at a different resolution on the device](https://github.com/MSOpenTech/angle/wiki/Scaling-your-app-to-run-at-different-resolution-on-the-device)
-* [Gaining performance by using Instancing](https://github.com/MSOpenTech/angle/wiki/Using-Instancing)
+* [Avoiding recompiling shaders by saving/restoring program binaries](https://github.com/Microsoft/angle/wiki/Caching-compiled-program-binaries)
+* [Scaling your app to run at a different resolution on the device](https://github.com/Microsoft/angle/wiki/Scaling-your-app-to-run-at-different-resolution-on-the-device)
+* [Gaining performance by using Instancing](https://github.com/Microsoft/angle/wiki/Using-Instancing)
 
 Windows Store Application Certifcation:
-* [Supporting the Windows Store Certification D3D Device Trim requirement](https://github.com/MSOpenTech/angle/wiki/Supporting-D3D-Device-Trim-requirement)
+* [Supporting the Windows Store Certification D3D Device Trim requirement](https://github.com/Microsoft/angle/wiki/Supporting-D3D-Device-Trim-requirement)
 
 Interop between OpenGL ES code and DirectX code:
-* [Using other DirectX content within ANGLE rendering, and vice-versa](https://github.com/MSOpenTech/angle/wiki/Interop-with-other-DirectX-code)
+* [Using other DirectX content within ANGLE rendering, and vice-versa](https://github.com/Microsoft/angle/wiki/Interop-with-other-DirectX-code)
 
 ***
 
 ### <a name="perf"></a>Improve your ANGLE app's performance
 
-Here is a list of [best practices for using ANGLE on Windows devices](https://github.com/MSOpenTech/angle/wiki/Getting-Good-Performance-From-ANGLE).
+Here is a list of [best practices for using ANGLE on Windows devices](https://github.com/Microsoft/angle/wiki/Getting-Good-Performance-From-ANGLE).
 
 ***
 
 ### <a name="knownissues"></a>Known issues and Breaking Changes
 
-Here are the [known issues](https://github.com/MSOpenTech/angle/wiki/Known-Issues) with ANGLE, which we are either trying to fix or are unable to fix.
+Here are the [known issues](https://github.com/Microsoft/angle/wiki/Known-Issues) with ANGLE, which we are either trying to fix or are unable to fix.
 
-Here are the recent [breaking changes](https://github.com/MSOpenTech/angle/wiki/Breaking-Changes) that we have made, which might affect your app if you update to the latest version of ANGLE.
+Here are the recent [breaking changes](https://github.com/Microsoft/angle/wiki/Breaking-Changes) that we have made, which might affect your app if you update to the latest version of ANGLE.
 
 ***
 
 ### <a name="contribute"></a>Contributing to ANGLE
 
-If you wish to contribute to ANGLE, then please contribute to the [master version of ANGLE](https://code.google.com/p/angleproject/wiki/ContributingCode). Your change can then be merged back into MSOpenTech/ANGLE.
+If you wish to contribute to ANGLE, then please contribute to the [master version of ANGLE](https://code.google.com/p/angleproject/wiki/ContributingCode). Your change can then be merged back into Microsoft/angle.
 
 ***
 

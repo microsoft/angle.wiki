@@ -1,6 +1,6 @@
 ### Compressed texture formats (e.g. ETC, ASTC, BC, DXT)
 
-Please see our [wiki page about compressed textures](https://github.com/MSOpenTech/angle/wiki/Loading-textures-from-dds-files) for more info.
+Please see our [wiki page about compressed textures](https://github.com/Microsoft/angle/wiki/Loading-textures-from-dds-files) for more info.
 
 ### Other texture formats (e.g. JPEG, PNG, BMP)
 
@@ -22,7 +22,7 @@ wanting to load images into DirectX textures using WIC. We have created a versio
 
 ### Obtaining WICTextureLoader
 
-A sample demonstrating how to use WICTextureLoader can be found in our [GitHub samples directory](https://github.com/MSOpenTech/angle/tree/ms-master/samples/texture_loading_wic). 
+A sample demonstrating how to use WICTextureLoader can be found in our [GitHub samples directory](https://github.com/Microsoft/angle/tree/ms-master/samples/texture_loading_wic). 
  
 To use WICTextureLoader in your own project, simply copy WICTextureLoader.h and WICTextureLoader.cpp from the samples directory and use it like this:
 

@@ -9,7 +9,7 @@ Using Instancing
 
 ### Example
 
-![Some instanced trees](https://raw.githubusercontent.com/wiki/MSOpenTech/angle/instanced_trees.png)
+![Some instanced trees](https://raw.githubusercontent.com/wiki/Microsoft/angle/instanced_trees.png)
 
 Without instancing, this scene would typically require 4 draw calls per tree (one for the leaves, one for the bark,
  one for the grass and one for the ground underneath). Since there are 7 trees, this means 7*4 = 28 draw calls in total.
@@ -70,7 +70,7 @@ that the data for aInstancedTreePosition should be updated for each tree drawn.
 ### Source Code
 
 A sample for instancing can be found in 
-[/samples/angle/simple_instancing](https://github.com/MSOpenTech/angle/tree/ms-master/samples/angle/simple_instancing). 
+[/samples/angle/simple_instancing](https://github.com/Microsoft/angle/tree/ms-master/samples/angle/simple_instancing). 
 This can be run by opening samples/samples.sln in Visual Studio.
 
 ***

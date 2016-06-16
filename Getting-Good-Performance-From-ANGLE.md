@@ -38,7 +38,7 @@ The two flags you should enable are:
 - This is configured using "IPropertySet", which is passed to eglCreateWindowSurface.
 - This is only supported in the Windows Store versions of ANGLE.
 
-See [this wiki page](https://github.com/MSOpenTech/angle/wiki/Running-your-app-at-a-lower-resolution-than-the-device) for more details.
+See [this wiki page](https://github.com/Microsoft/angle/wiki/Running-your-app-at-a-lower-resolution-than-the-device) for more details.
 
 ***
 
@@ -59,7 +59,7 @@ See [this wiki page](https://github.com/MSOpenTech/angle/wiki/Running-your-app-a
 - Instead of compiling shaders every time the app is run, the extension allows your app to compile them once (e.g. during the app’s first run), save the compiled binary to disk, and simply reload it from disk next time the app is run.
 - This can be a lot faster than compiling the shaders from source.
 
-See [this wiki page](https://github.com/MSOpenTech/angle/wiki/Caching-compiled-program-binaries) for more details and example code.
+See [this wiki page](https://github.com/Microsoft/angle/wiki/Caching-compiled-program-binaries) for more details and example code.
 
 ***
 

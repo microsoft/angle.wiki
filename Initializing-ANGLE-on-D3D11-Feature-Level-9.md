@@ -2,7 +2,7 @@ EGL initialization on some D3D11 Feature Level 9 hardware (e.g. Windows Phones, 
 
 ### Short answer
 
-To initialize your Windows Store App for OpenGL ES using ANGLE, we highly recommend using our [Visual Studio templates](https://github.com/MSOpenTech/angle/wiki/Choosing-VS-Template). These templates perform all of the OpenGL ES API calls necessary to initialize your Windows Store app on any supported hardware, ranging from desktop PCs to Surface RTs and Windows Phones.
+To initialize your Windows Store App for OpenGL ES using ANGLE, we highly recommend using our [Visual Studio templates](https://github.com/Microsoft/angle/wiki/Choosing-VS-Template). These templates perform all of the OpenGL ES API calls necessary to initialize your Windows Store app on any supported hardware, ranging from desktop PCs to Surface RTs and Windows Phones.
 
 ### Long answer
 

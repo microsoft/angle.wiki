@@ -19,10 +19,10 @@ Note that the Cross Platform Visual Studio 2015 template only supports CoreWindo
 
 ### <a name="msmastertemplates"></a>Additional Templates
 
-Additional templates come with this repository and can be found [here](https://github.com/MSOpenTech/angle/tree/ms-master/templates/).
+Additional templates come with this repository and can be found [here](https://github.com/Microsoft/angle/tree/ms-master/templates/).
 Use these templates if you are compiling ANGLE yourself rather than using the ANGLE.WindowsStore NuGet package or require XAML in your application.
 
-You can install these templates by running install.bat in the /templates/ directory of your copy of ANGLE, or follow [these manual steps](https://github.com/MSOpenTech/angle/wiki/Installing-Templates).
+You can install these templates by running install.bat in the /templates/ directory of your copy of ANGLE, or follow [these manual steps](https://github.com/Microsoft/angle/wiki/Installing-Templates).
 
 Once you’ve installed the templates, you’ll be able to go "File -> New -> Project" in Visual Studio and easily create apps for OpenGL ES!
 

@@ -6,7 +6,7 @@
 
 ### Demo
 
-![ANGLE and Win2D interop](https://raw.githubusercontent.com/wiki/MSOpenTech/angle/win2d-angle-interop.png)
+![ANGLE and Win2D interop](https://raw.githubusercontent.com/wiki/Microsoft/angle/win2d-angle-interop.png)
 
 The above example shows Win2D's ["Burning Text Example"](https://github.com/Microsoft/Win2D/tree/master/samples/ExampleGallery/Shared) being used 
 inside an OpenGL ES scene, which is rendered using ANGLE. Both the flames on the text (rendered by Win2D) and the cube (rendered by ANGLE) update every frame.

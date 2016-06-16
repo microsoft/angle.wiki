@@ -39,4 +39,4 @@ _Example D3D11 Feature Level 9_3 devices include Windows Phones_
 
 None!
 
-If you experience other issues with ANGLE in the Windows Store, then please file a [GitHub issue here](https://github.com/MSOpenTech/angle/issues).
+If you experience other issues with ANGLE in the Windows Store, then please file a [GitHub issue here](https://github.com/Microsoft/angle/issues).
