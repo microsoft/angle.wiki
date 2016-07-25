@@ -33,6 +33,8 @@ ANGLE fully supports these C++ app types:
 * Windows 8.1 and Windows Phone 8.1 apps
 * Windows desktop applications
 
+Experimental support for HoloLens is available in a dedicated branch [found here](https://github.com/Microsoft/angle/tree/ms-holographic-experimental).
+
 ***
 
 ### <a name="whatversions"></a>What versions of OpenGL ES does ANGLE support?
