@@ -1,8 +1,8 @@
 Ready-to-use binaries of ANGLE are distributed via [NuGet](http://www.nuget.org). This page describes how to install the ANGLE NuGet packages into your project.
 
-The ANGLE NuGet package works with:
-* Windows 8.1 and Windows Phone 8.1 projects (Visual Studio 2013 Update 4+ or Visual Studio 2015)
-* Universal Windows Platform (Windows 10) projects (Visual Studio 2015)
+There are two ANGLE NuGet packages:
+* One for [Universal Windows Platform (Windows 10)](https://www.nuget.org/packages/ANGLE.WindowsStore/) projects (Visual Studio 2015)
+* One for [Windows 8.1 and Windows Phone 8.1](https://www.nuget.org/packages/ANGLE.WindowsStore.win81) projects (Visual Studio 2013 Update 4+ or Visual Studio 2015)
 
 If you wish to use ANGLE in a classic "desktop" application then you must obtain the binaries via another method. For example, you could compile ANGLE from source.
 
@@ -18,7 +18,7 @@ These instructions assume that you are using Visual Studio 2013 Update 4 as the 
 1. Right click on the solution and select "Manage NuGet Packages For Solution..." from the context menu.
 2. When the NuGet package management dialog opens, make sure "nuget.org" or "Online | nuget.org" is selected as the source.
 3. In the search box, search for ANGLE.
-4. Select the ANGLE.WindowsStore entry and click Install.
+4. Select the appropriate ANGLE.WindowsStore entry and click Install.
 5. In the project selection dialog, make sure all projects using ANGLE are selected and click Install/OK.
 6. Close the package management dialog
 
