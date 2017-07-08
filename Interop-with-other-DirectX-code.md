@@ -18,6 +18,7 @@ inside an OpenGL ES scene, which is rendered using ANGLE. Both the flames on the
 1) In your DirectX code, make sure you have a D3D11 Texture2D with the D3D11_RESOURCE_MISC_SHARED flag. For example, you could create one on your own
 D3D11 device like this:
 
+```
     D3D11_TEXTURE2D_DESC texDesc = { 0 };
     texDesc.Width = width;
     texDesc.Height = height;
@@ -37,9 +38,11 @@ D3D11 device like this:
     {
         // error handling code
     }
+```
 
 2) Get the shared HANDLE to this D3D texture, and pass it into ANGLE to create an EGL surface. For example:
 
+```
     ComPtr<IDXGIResource> dxgiResource;
     HANDLE sharedHandle;
     hr = d3dTex.As(&dxgiResource);
@@ -70,9 +73,11 @@ D3D11 device like this:
     {
         // error handling code
     }
+```
 
 3) Bind this EGL surface to a GL texture
 
+```
     GLuint glTex;
 
     glGenTextures(1, &glTex);
@@ -82,6 +87,7 @@ D3D11 device like this:
 
     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
     glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+```
 
 4) Write your DirectX code to render onto 'd3dTex', and your GL code to use 'glTex'. The contents of the two textures will always match. 
 Make sure to flush your DirectX rendering to ensure it's complete before trying to use its content in your GL scene.
