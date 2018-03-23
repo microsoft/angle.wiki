@@ -1,24 +1,20 @@
 ### Overview
 * This wiki page contains a lot of advice to help you get good performance out of ANGLE.
 * Most of the advice applies to all ANGLE apps. 
-- Some advice applies to Windows Store only. Some applies to certain hardware (e.g. Windows Phones).
+* Some advice applies to Windows Store only. Some applies to certain hardware (e.g. Windows Phones).
 
 ***
 
-### - Use our render-to-backbuffer flags
+### - Use the "fast present path" (a.k.a. render-to-backbuffer) flags
 
 Note: These are turned on by default in our Windows Store templates.
 
 - Due to differences between the GL and D3D11 coordinate systems, ANGLE usually renders its content upside-down onto a offscreen texture, before inverting this and rendering it to the screen.
 - This inversion is expensive on mobile GPUs. For example, it takes 20% of each frame on a Lumia 630.
 - We’ve implemented an OpenGL ES extension to render the content directly to the screen, the correct way up. This is a big performance win!
-- See our Visual Studio templates for examples of how to use these flags.
-- Note that the extension technically breaks OpenGL ES conformance in certain corner-cases.
-- If you experience problems with this then you should disable our auto-inversion.
+- Note that the extension technically breaks OpenGL ES conformance in certain corner-cases, but in practice this is unlikely to be an issue.
 
-The two flags you should enable are:
- - EGL_ANGLE_SURFACE_RENDER_TO_BACK_BUFFER
- - EGL_ANGLE_DISPLAY_ALLOW_RENDER_TO_BACK_BUFFER
+Please see the [EGL_ANGLE_experimental_present_path spec](https://github.com/Microsoft/angle/blob/ms-master/extensions/EGL_ANGLE_experimental_present_path.txt) for more details
 
 ***
 
