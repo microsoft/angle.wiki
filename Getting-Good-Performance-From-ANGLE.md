@@ -7,7 +7,7 @@
 
 ### - Use the "fast present path" (a.k.a. render-to-backbuffer) flags
 
-Note: ANGLE doesn't use these flags by default, but we they are set in our Windows Store templates.
+Note: ANGLE doesn't use these flags by default, but they are set in our Windows Store templates.
 
 - Due to differences between the GL and D3D11 coordinate systems, ANGLE usually renders its content upside-down onto a offscreen texture, before inverting this and rendering it to the screen.
 - This inversion is expensive on mobile GPUs. For example, it takes 20% of each frame on a Lumia 630.
