@@ -9,7 +9,7 @@
 
 Note: ANGLE doesn't use these flags by default, but they are set in our Windows Store templates.
 
-- Due to differences between the GL and D3D11 coordinate systems, ANGLE usually renders its content upside-down onto a offscreen texture, before inverting this and rendering it to the screen.
+- Due to differences between the GL and D3D11 coordinate systems, ANGLE usually renders its content upside-down onto an offscreen texture, before inverting this and rendering it to the screen.
 - This inversion is expensive on mobile GPUs. For example, it takes 20% of each frame on a Lumia 630.
 - We’ve implemented an OpenGL ES extension to render the content directly to the screen, the correct way up. This is a big performance win!
 - Note that the extension technically breaks OpenGL ES conformance in certain corner-cases, but in practice this is unlikely to be an issue.
