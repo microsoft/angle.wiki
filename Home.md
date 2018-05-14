@@ -166,7 +166,7 @@ Here are the recent [breaking changes](https://github.com/Microsoft/angle/wiki/B
 
 ### <a name="contribute"></a>Contributing to ANGLE
 
-If you wish to contribute to ANGLE, then please contribute to the [master version of ANGLE](https://code.google.com/p/angleproject/wiki/ContributingCode). Your change can then be merged back into Microsoft/angle.
+If you wish to contribute to ANGLE, then please contribute to the [master version of ANGLE](https://chromium.googlesource.com/angle/angle). Your change can then be merged back into Microsoft/angle.
 
 ***
 
