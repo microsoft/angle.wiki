@@ -6,7 +6,7 @@
 2. [Which versions of OpenGL ES are supported?](#whatversions)
 3. [Where to get ANGLE](#wheretoget)
 4. [Requirements for using ANGLE](#requirements)
-5. [Quick start from source] (#quickstartfromsource)
+5. [Quick start from source] (#quick-start-from-source)
 6. [Sample code and tutorials](#samplecode)
 7. [Improve your ANGLE app's performance](#perf)
 8. [Known issues and Breaking Changes](#knownissues)
