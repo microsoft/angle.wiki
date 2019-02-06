@@ -97,7 +97,7 @@ Windows 8.1 and/or Windows Phone 8.1 Development:
 * Visual Studio Community 2013 (Update 4), or higher/later.
 * Windows 8.1 for local Windows development.
 
-Clasic Windows (Desktop) Development:
+Classic Windows (Desktop) Development:
 * Visual Studio 2015 Community or higher.
 
 ***
