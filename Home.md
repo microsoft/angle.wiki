@@ -1,3 +1,10 @@
+# This repository is deprecated.
+Please do not use this repository or the ANGLE.WindowStore NuGet package. Instead, please build ANGLE yourself from Google's master ANGLE repository: https://opensource.google.com/projects/angle.
+
+We have upstreamed all changes from Microsoft/ANGLE to the master ANGLE repository.
+
+The wiki below (last updated in 2016) still contains some useful tips when using ANGLE. However, parts of it are likely to be out of date.
+
 ## Welcome to the Microsoft ANGLE wiki!
 
 ### Navigation
